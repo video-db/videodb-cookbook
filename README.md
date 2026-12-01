@@ -58,6 +58,11 @@ Most of the code examples are written in Python, though the concepts can be appl
 | [Multicam Basketball Analysis](./real_time_streaming/multicam/Multicam_Basketball_Analysis.ipynb) | <a href="https://colab.research.google.com/github/video-db/videodb-cookbook/blob/main/real_time_streaming/multicam/Multicam_Basketball_Analysis.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 | [Multicam Public Surveillance](./real_time_streaming/multicam/Multicam_Public_Surveillance.ipynb) | <a href="https://colab.research.google.com/github/video-db/videodb-cookbook/blob/main/real_time_streaming/multicam/Multicam_Public_Surveillance.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 
+### Desktop Capture
+| Cookbook | Run |
+|:---------|:---:|
+| [Desktop Recording Quickstart](./capture/Desktop_Recording_Quickstart.ipynb) | On your own computer. It records the desktop it runs on |
+
 ### Meeting Agent
 | Cookbook | Colab |
 |:---------|:-----:|
